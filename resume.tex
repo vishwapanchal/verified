@@ -1,0 +1,191 @@
+%-------------------------
+% Resume - Vishwa Panchal
+% ATS-Optimized | Single Page
+%-------------------------
+
+\documentclass[a4paper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{charter}
+\usepackage[T1]{fontenc}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.60in}
+\addtolength{\evensidemargin}{-0.60in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-0.80in}
+\addtolength{\textheight}{1.65in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlength{\footskip}{4pt}
+
+\linespread{1.0}
+
+\titleformat{\section}{
+  \vspace{-2pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule\vspace{-4pt}]
+
+\pdfgentounicode=1
+
+%------ Commands ------
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+
+\newcommand{\resumeSubheading}[4]{%
+  \vspace{-1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \small #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-5pt}%
+}
+
+\newcommand{\resumeProjectHeading}[3]{%
+  \vspace{-1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \small #3 \\
+    \textit{\small #2} & \\
+  \end{tabular*}\vspace{-5pt}%
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{%
+  \begin{itemize}[leftmargin=0.22in, topsep=1pt, itemsep=1pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-3pt}}
+
+%------ Document ------
+\begin{document}
+
+%---- HEADING ----
+\begin{center}
+  {\Large\bfseries Vishwa Panchal}\\[2pt]
+  \small
+  Bangalore, India \textbar{}
+  +91 8277665467 \textbar{}
+  \href{mailto:thevishwapanchal@gmail.com}{thevishwapanchal@gmail.com}\\[1pt]
+  \href{https://linkedin.com/in/thevishwapanchal}{linkedin.com/in/thevishwapanchal} \textbar{}
+  \href{https://github.com/vishwapanchal}{github.com/vishwapanchal} \textbar{}
+  \href{https://thevishwapanchal.pages.dev}{thevishwapanchal.pages.dev}
+\end{center}
+
+\vspace{-6pt}
+
+%---- SUMMARY ----
+\section{Summary}
+\small{Backend-focused software engineer with experience building \textbf{production-ready REST APIs},
+\textbf{ML pipelines}, and \textbf{data analytics} systems using \textbf{Python} and
+\textbf{FastAPI}. Designed \textbf{semantic search} and \textbf{Contextual RAG} engines leveraging
+\textbf{LLMs}, \textbf{FAISS}, and \textbf{vector databases}. \textbf{AWS Certified Solutions
+Architect -- Associate} with deployment on \textbf{EC2}, \textbf{S3}, \textbf{RDS};
+proficient in \textbf{Docker}, \textbf{CI/CD}, \textbf{MongoDB aggregation}, and
+\textbf{cloud infrastructure} provisioning.}
+
+%---- EDUCATION ----
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {R.V. College of Engineering}{Bangalore, Karnataka}
+    {B.E.\ in Information Science and Engineering \textbar{} CGPA: 8.07/10.0}
+    {Sept 2024 -- May 2027}
+  \resumeSubheading
+    {Government Polytechnic}{Kalaburagi, Karnataka}
+    {Diploma in Computer Science and Engineering \textbar{} CGPA: 9.73/10.0}
+    {Aug 2021 -- May 2024}
+\resumeSubHeadingListEnd
+
+%---- EXPERIENCE ----
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Software Development Intern -- Cybercrime Research}{Aug 2026 -- Present}
+    {CCITR, CID Karnataka}{Bangalore}
+    \resumeItemListStart
+      \resumeItem{Collaborating with \textbf{CCITR, CID Karnataka} to productionize a hackathon-winning \textbf{APK threat analysis} platform for statewide use by \textbf{Karnataka Police}, focusing on backend architecture and scalability}
+\resumeItem{Designing and implementing \textbf{FastAPI} services, \textbf{PostgreSQL} schemas, and \textbf{Docker}-based deployments on \textbf{Linux} servers to support large-scale malicious APK ingestion, analysis, and reporting workflows}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {R\&D Intern -- Cloud Engineering \& DevOps}{Jan 2024 -- Apr 2024}
+    {ProLEAP Academy \textbar{}
+    \href{https://drive.google.com/file/d/1ZavUiIrErK0h9AXcWcQBC4nhVuLa6Xek/view?usp=sharing}{View Certificate}}{Remote}
+    \resumeItemListStart
+      \resumeItem{Selected as \textbf{top performer} among \textbf{60+} candidates; provisioned \textbf{8+ AWS EC2} instances and automated server management with \textbf{Bash scripts}, reducing deployment time by \textbf{40\%}}
+      \resumeItem{Configured \textbf{3 CI/CD pipelines} with \textbf{Jenkins} and \textbf{GitHub Actions}; containerized multi-service applications using \textbf{Docker}; managed \textbf{IaC} via \textbf{Terraform} and \textbf{Ansible}}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%---- PROJECTS ----
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {Verified -- Verifiable Trust Layer for AI-Agent Structured Output}
+    {Python \textbar{} FastAPI \textbar{} x402 Protocol \textbar{} Ed25519 \textbar{} Merkle Trees \textbar{} Algorand \textbar{} React \textbar{} Cloudflare}
+    {\href{https://verified402.pages.dev}{Live Demo} \textbar{} \href{https://github.com/vishwapanchal/verified}{GitHub}}
+    \resumeItemListStart
+      \resumeItem{Built a fail-closed verification pipeline that validates AI-agent structured output (schema, type, syntax, SQL-safety, privacy) locally, escalating to \textbf{paid, on-chain-settled semantic repair} via the \textbf{x402 HTTP 402} payment protocol only when deterministic repair is insufficient}
+      \resumeItem{Issued a cryptographically \textbf{Ed25519-signed}, \textbf{SHA-256} hash-bound receipt for every request; anchored tamper-evident \textbf{Merkle roots} of batched receipts on the \textbf{Algorand} blockchain, enabling independent verification without backend access}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {Gram Sahayak -- AI-Driven Civic Governance \& Analytics Platform}
+    {Python \textbar{} FastAPI \textbar{} MongoDB \textbar{} Motor \textbar{} LLM \textbar{} AWS S3 \textbar{} Docker}
+    {\href{https://github.com/vishwapanchal/project-gramsahayak}{GitHub}}
+    \resumeItemListStart
+      \resumeItem{Built a Contextual RAG engine using \textbf{Xiaomi/Mimo LLM} to synthesize community discussions into real-time intelligence reports; engineered 14-day \textbf{SLA auto-escalation} logic for grievance redressal}
+      \resumeItem{Architected an \textbf{async FastAPI} backend serving \textbf{38 REST endpoints} across 9 routers; designed \textbf{MongoDB} schemas spanning \textbf{10 collections} with aggregation pipelines and \textbf{AWS S3} integration via \textbf{Boto3}}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%---- ACHIEVEMENTS ----
+\section{Achievements}
+\resumeItemListStart
+  \resumeItem{\textbf{CIDECODE 2026 Hackathon -- 1st Place, APK Threat Analysis} (CCITR, CID Karnataka): Won \textbf{1st place} among \textbf{1,800+ students} at India's premier cybercrime investigation summit, securing \textbf{Rs.~75,000} prize and a \textbf{research internship} at CCITR, CID}
+  \resumeItem{\textbf{AI for Bharat 2026 -- Dual Theme Winner} (PAN IIT \& Government of Karnataka): Built \textbf{NammaNexus} (ML-powered EV optimization) and \textbf{SolarWind KA} (\textbf{GNN}-based energy forecasting); ranked \textbf{Top 50} from \textbf{16,000+} registrations; \textbf{only team to win 2 themes}, securing \textbf{Rs.~2 Lakhs}}
+\resumeItemListEnd
+
+%---- TECHNICAL SKILLS ----
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}, topsep=1pt, itemsep=1pt, parsep=0pt]
+  \small{
+  \item\textbf{Languages:\enspace}Python, JavaScript, SQL, Bash/Shell Scripting, Java
+  \item\textbf{Backend:\enspace}FastAPI, RESTful APIs, Microservices, Async Programming, Nginx, Pydantic
+  \item\textbf{AI \& ML:\enspace}LLMs (RAG), Prompt Engineering, Vector Databases (FAISS), SentenceTransformers, NLP, GNN
+  \item\textbf{Data \& Databases:\enspace}PostgreSQL, MongoDB (Aggregation Pipelines), MySQL, Redis, Pandas, NumPy, AWS RDS
+  \item\textbf{Cloud (AWS):\enspace}EC2, S3, RDS, IAM, Lambda, CloudWatch, Security Groups, VPC
+  \item\textbf{DevOps \& Tools:\enspace}Docker, Jenkins, GitHub Actions, Git, Terraform, Ansible, Linux (Ubuntu, RHEL), Postman, Jira
+  }
+\end{itemize}
+
+%---- CERTIFICATIONS ----
+\section{Certifications}
+\begin{itemize}[leftmargin=0.15in, label={}, topsep=0pt, itemsep=0pt, parsep=0pt]
+  \small{
+  \item\textbf{AWS Certified Solutions Architect -- Associate} \textbar{} Amazon Web Services \textbar{} \href{https://www.credly.com/badges/108fd17f-b014-45e8-99f1-94c34e308cd8/public_url}{Verify}
+  \item\textbf{Google Cloud Platform Cloud Arcade Facilitator} \textbar{} Google Cloud Skills Boost \textbar{} \href{https://www.cloudskillsboost.google/public_profiles/483f7fc1-eb7b-4966-8d27-cb43c6858bfc}{Verify}
+  \item\textbf{Networking Fundamentals -- TCP/IP, DNS, HTTP} \textbar{} Cisco Networking Academy \textbar{} \href{https://www.credly.com/badges/a980ec04-0abf-4d73-b4e9-0a15ba130288/public_url}{Verify}
+  \item\textbf{Data Structures \& Algorithms in Python} \textbar{} Udemy \textbar{} \href{https://www.udemy.com/certificate/UC-c5e7b057-28a5-41e5-8f98-c5f2c9e300cc/}{Verify}
+  \item\textbf{Big Data Computing} \textbar{} NPTEL \textbar{} \href{https://drive.google.com/file/d/1zgNkRijSnUgUnOqplYxJLO8M2rjnCcwp/view?usp=sharing}{Verify}
+  \item\textbf{Decoding DevOps -- From Basics to Advanced Projects with AI} \textbar{} Udemy \textbar{} \href{https://www.udemy.com/certificate/UC-22336dd1-449c-4bed-960c-ff0d0342458a/}{Verify}
+  }
+\end{itemize}
+
+\end{document}
